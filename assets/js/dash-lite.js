@@ -15,17 +15,18 @@
   var DATASETS = ['projects', 'tabs', 'reconcile', 'district_pop'];
   var DATA_DIR = 'data/';
 
-  var PALETTE = {
-    light: ['#1d4e89', '#2a78d6', '#1b9aaa', '#62b6e6', '#7fd1ae', '#7a4fb8', '#7a8b99', '#d9c8a0'],
-    dark: ['#608fcc', '#2f7fe8', '#49b2c2', '#81cffe', '#9deac8', '#a58be8', '#93a3b1', '#edddb6']
-  };
+  /* Бүлгийн өнгө CSS-ийн --g1…--g4 токеноос уншигдана (цайвар/бараан горимд тус тусдаа шалгагдсан). */
+  function readColors() {
+    var cs = getComputedStyle(document.documentElement);
+    return ['--g1', '--g2', '--g3', '--g4'].map(function (v) { return cs.getPropertyValue(v).trim(); });
+  }
 
   var sources = {};
   var calcs = [];
   var draws = {};
 
   var dash = {
-    colors: PALETTE.light,
+    colors: [],
     calc: function (id, spec) {
       calcs.push({ id: id, inputs: spec.inputs || [], fn: spec.fn });
       sources[id] = { status: 'loading', data: null };
@@ -79,11 +80,11 @@
   function applyTheme() {
     var t = currentTheme();
     document.documentElement.setAttribute('data-theme', t);
-    dash.colors = PALETTE[t];
+    dash.colors = readColors();
     var btn = document.getElementById('theme-toggle');
     if (btn) {
       btn.setAttribute('aria-pressed', String(t === 'dark'));
-      btn.textContent = t === 'dark' ? 'Цайвар горим' : 'Бараан горим';
+      btn.textContent = t === 'dark' ? '☀ Цайвар горим' : '☾ Бараан горим';
     }
     if (typeof window.bdPaint === 'function') window.bdPaint();
     runAll();
@@ -116,10 +117,11 @@
       if (window.innerWidth === w) return;
       w = window.innerWidth;
       clearTimeout(t);
-      t = setTimeout(function () { run('tab-chart'); run('district-chart'); }, 150);
+      t = setTimeout(function () { ['tab-chart', 'fund-chart', 'district-chart', 'tallbar'].forEach(run); }, 150);
     });
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
-  else start();
+  /* defer скриптүүд бүгд (app.js орно) ажилласны дараа эхэлнэ */
+  if (document.readyState === 'complete') start();
+  else document.addEventListener('DOMContentLoaded', start);
 })();

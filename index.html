@@ -6,8 +6,8 @@
   <title>Нийслэлийн 2027 оны төсөв: 4 бүлгийн хяналтын самбар</title>
   <meta name="description" content="Улаанбаатар хотын 2027 оны төсвийн хөрөнгө оруулалт ба урсгал зардлыг илтгэлийн 4 бүлгээр нэгтгэсэн хяналтын самбар.">
   <meta property="og:title" content="Нийслэлийн 2027 оны төсөв: 4 бүлгийн хяналтын самбар">
-  <meta property="og:description" content="Түгжрэл, агаарын бохирдол, дэд бүтэц, засаглал: хөрөнгө оруулалт, дүүргийн нэг хүнд ногдох дүн, илтгэлтэй тулгалт.">
-  <meta name="theme-color" content="#1d4e89">
+  <meta property="og:description" content="Түгжрэл, агаарын бохирдол, дэд бүтэц, засаглал: хөрөнгө оруулалт, эх үүсвэр, дүүргийн нэг хүнд ногдох дүн, илтгэлтэй тулгалт.">
+  <meta name="theme-color" content="#2563c9">
   <script>
     (function () {
       var t = null;
@@ -24,136 +24,154 @@
 </head>
 <body>
 <main class="shell">
-  <div class="topbar"><button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false">Бараан горим</button></div>
-  <div class="bd">
-    <header id="top">
-      <p class="bd-kicker">Улаанбаатар хот · 2027 оны төсвийн төсөл</p>
-      <h1 class="bd-title">Нийслэлийн 2027 оны төсөв: 4 бүлгийн хяналтын самбар</h1>
-      <p class="bd-lede">Хөрөнгө оруулалт болон жагсаалтаас гадуурх урсгал зардлыг нийлүүлэхэд илтгэлийн 4 бүлэгт <b data-draw="lede-total" data-source="totals" data-field="total_bn" data-row="0" class="dash-skeleton">—</b> тэрбум ₮ ногдож байна. Хамгийн их хэсэг нь <b data-draw="lede-top" data-source="by_group" data-field="group" data-row="0" class="dash-skeleton">—</b> (<b data-draw="lede-share" data-source="by_group" data-field="share_pct" data-row="0" class="dash-skeleton">—</b>%).</p>
-    </header>
-  
-    <section id="kpis" class="bd-kpis">
-      <div class="bd-card" id="kpi-total">
-        <div class="bd-kl">Нийт, 4 бүлгээр</div>
-        <div class="bd-kv"><span data-draw="k-total" data-source="totals" data-field="total_bn" data-row="0" class="dash-skeleton">—</span><span class="bd-ku">тэрбум ₮</span></div>
-        <div class="bd-split" data-draw="k-split" data-source="totals" aria-hidden="true"></div>
-        <div class="bd-ks"><i class="bd-sw" data-c="0"></i>хөрөнгө оруулалт <i class="bd-sw bd-sw-off" data-c="0"></i>урсгал зардал, сан</div>
-      </div>
-      <div class="bd-card" id="kpi-invest">
-        <div class="bd-kl">Хөрөнгө оруулалт, 2027</div>
-        <div class="bd-kv"><span data-draw="k-invest" data-source="totals" data-field="invest_bn" data-row="0" class="dash-skeleton">—</span><span class="bd-ku">тэрбум ₮</span></div>
-        <div class="bd-ks"><span data-draw="k-n" data-source="totals" data-field="n_projects" data-row="0" class="dash-skeleton">—</span> төсөл, арга хэмжээ (Хавсралт 2–5)</div>
-      </div>
-      <div class="bd-card" id="kpi-offlist">
-        <div class="bd-kl">Жагсаалтаас гадуурх зардал, сан</div>
-        <div class="bd-kv"><span data-draw="k-off" data-source="totals" data-field="offlist_bn" data-row="0" class="dash-skeleton">—</span><span class="bd-ku">тэрбум ₮</span></div>
-        <div class="bd-ks">Коксжсон түлш, цалин, НТХС зэрэг илтгэлд орсон урсгал зардал</div>
-      </div>
-      <div class="bd-card" id="kpi-check">
-        <div class="bd-kl">Илтгэлтэй тулгалт</div>
-        <div class="bd-kv"><span data-draw="k-match" data-source="totals" data-field="matched" data-row="0" class="dash-skeleton">—</span><span class="bd-ku">/ <span data-draw="k-checked" data-source="totals" data-field="checked" data-row="0" class="dash-skeleton">—</span> таарсан</span></div>
-        <div class="bd-ks">Илтгэлийн үзүүлэлтийг жагсаалттай харьцуулсан (зөрүү ≤ 0.1 тэрбум)</div>
-      </div>
-    </section>
-  
-    <section id="groups">
-      <div class="bd-sec-h">
-        <h2 class="bd-h2"><span class="bd-num">01</span>Илтгэлийн 4 бүлэг</h2>
-        <span class="bd-sub">Карт дээр дарж доорх график, хүснэгтийг шүүнэ.</span>
-      </div>
-      <div class="bd-groups">
-        <button type="button" class="bd-gc" id="g-tug" data-group="ТҮГЖРЭЛ" data-c="0" aria-pressed="false">
-          <span class="bd-gn"><i class="bd-dot" data-c="0"></i>ТҮГЖРЭЛ</span>
-          <span class="bd-gv"><span data-draw="gc-total" data-group="ТҮГЖРЭЛ" data-source="by_group" data-field="total_bn" data-where="group=ТҮГЖРЭЛ" class="dash-skeleton">—</span><span class="bd-ku">тэрбум ₮</span></span>
-          <span class="bd-split" data-draw="gc-bar" data-group="ТҮГЖРЭЛ" data-source="by_group" aria-hidden="true"></span>
-          <span class="bd-gm"><b data-draw="gc-share" data-group="ТҮГЖРЭЛ" data-source="by_group" data-field="share_pct" data-where="group=ТҮГЖРЭЛ">—</b>% · <span data-draw="gc-n" data-group="ТҮГЖРЭЛ" data-source="by_group" data-field="n" data-where="group=ТҮГЖРЭЛ">—</span> төсөл</span>
-          <span class="bd-gm">Авто зам · Нийтийн тээвэр · Төвлөрлийг сааруулах</span>
-        </button>
-        <button type="button" class="bd-gc" id="g-air" data-group="АГААРЫН БОХИРДОЛ" data-c="1" aria-pressed="false">
-          <span class="bd-gn"><i class="bd-dot" data-c="1"></i>АГААРЫН БОХИРДОЛ</span>
-          <span class="bd-gv"><span data-draw="gc-total" data-group="АГААРЫН БОХИРДОЛ" data-source="by_group" data-field="total_bn" data-where="group=АГААРЫН БОХИРДОЛ" class="dash-skeleton">—</span><span class="bd-ku">тэрбум ₮</span></span>
-          <span class="bd-split" data-draw="gc-bar" data-group="АГААРЫН БОХИРДОЛ" data-source="by_group" aria-hidden="true"></span>
-          <span class="bd-gm"><b data-draw="gc-share" data-group="АГААРЫН БОХИРДОЛ" data-source="by_group" data-field="share_pct" data-where="group=АГААРЫН БОХИРДОЛ">—</b>% · <span data-draw="gc-n" data-group="АГААРЫН БОХИРДОЛ" data-source="by_group" data-field="n" data-where="group=АГААРЫН БОХИРДОЛ">—</span> төсөл</span>
-          <span class="bd-gm">Хагас коксжсон түлш · Бохирдлыг бууруулах · Газар чөлөөлөлт</span>
-        </button>
-        <button type="button" class="bd-gc" id="g-infra" data-group="ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" data-c="2" aria-pressed="false">
-          <span class="bd-gn"><i class="bd-dot" data-c="2"></i>ДЭД БҮТЦИЙН ХҮРТЭЭМЖ</span>
-          <span class="bd-gv"><span data-draw="gc-total" data-group="ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" data-source="by_group" data-field="total_bn" data-where="group=ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" class="dash-skeleton">—</span><span class="bd-ku">тэрбум ₮</span></span>
-          <span class="bd-split" data-draw="gc-bar" data-group="ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" data-source="by_group" aria-hidden="true"></span>
-          <span class="bd-gm"><b data-draw="gc-share" data-group="ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" data-source="by_group" data-field="share_pct" data-where="group=ДЭД БҮТЦИЙН ХҮРТЭЭМЖ">—</b>% · <span data-draw="gc-n" data-group="ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" data-source="by_group" data-field="n" data-where="group=ДЭД БҮТЦИЙН ХҮРТЭЭМЖ">—</span> төсөл</span>
-          <span class="bd-gm">Нийгмийн · Инженерийн дэд бүтэц · Хот нийтийн аж ахуй · Ногоон байгууламж</span>
-        </button>
-        <button type="button" class="bd-gc" id="g-gov" data-group="ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" data-c="3" aria-pressed="false">
-          <span class="bd-gn"><i class="bd-dot" data-c="3"></i>ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ</span>
-          <span class="bd-gv"><span data-draw="gc-total" data-group="ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" data-source="by_group" data-field="total_bn" data-where="group=ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" class="dash-skeleton">—</span><span class="bd-ku">тэрбум ₮</span></span>
-          <span class="bd-split" data-draw="gc-bar" data-group="ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" data-source="by_group" aria-hidden="true"></span>
-          <span class="bd-gm"><b data-draw="gc-share" data-group="ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" data-source="by_group" data-field="share_pct" data-where="group=ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ">—</b>% · <span data-draw="gc-n" data-group="ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" data-source="by_group" data-field="n" data-where="group=ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ">—</span> төсөл</span>
-          <span class="bd-gm">Засаглал · Цалин · Үнэт цаас · Дүүрэг · ҮТП · Аюулгүй байдал</span>
-        </button>
-      </div>
-    </section>
-  
-    <section id="tabs" class="bd-card">
-      <div class="bd-sec-h">
-        <h2 class="bd-h2"><span class="bd-num">02</span>Илтгэлийн табаар</h2>
-        <div class="bd-chips">
-          <button type="button" class="bd-chip" id="f-all" data-group="" aria-pressed="true">Бүх бүлэг</button>
-          <button type="button" class="bd-chip" data-group="ТҮГЖРЭЛ" aria-pressed="false">Түгжрэл</button>
-          <button type="button" class="bd-chip" data-group="АГААРЫН БОХИРДОЛ" aria-pressed="false">Агаарын бохирдол</button>
-          <button type="button" class="bd-chip" data-group="ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" aria-pressed="false">Дэд бүтэц</button>
-          <button type="button" class="bd-chip" data-group="ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" aria-pressed="false">Засаглал</button>
-        </div>
-      </div>
-      <p class="bd-sub">Тэрбум ₮. Бүдэг хэсэг нь жагсаалтаас гадуурх урсгал зардал, сан. Мөр дээр очиж тайлбарыг харна.</p>
-      <div class="bd-chart dash-skeleton" id="tab-chart" data-draw="tab-chart" data-source="tabs"></div>
-    </section>
-  
-    <div class="bd-grid2">
-      <section id="top-projects" class="bd-card">
-        <div class="bd-sec-h"><h2 class="bd-h2"><span class="bd-num">03</span>2027 онд хамгийн их санхүүжих 10 төсөл</h2></div>
-        <p class="bd-sub">Бүлгийн сонголтыг дагана. Тэрбум ₮; доор нь илтгэлийн таб.</p>
-        <div class="bd-tw">
-          <table class="bd-table" data-source="projects" data-row-key="id">
-            <thead><tr><th class="bd-rank">#</th><th data-field="name">Төсөл</th><th class="n" data-field="amt_bn">2027</th><th class="n" data-field="cost_bn">Төсөвт өртөг</th></tr></thead>
-            <tbody data-draw="top-body"></tbody>
-          </table>
-        </div>
-      </section>
-      <section id="districts" class="bd-card">
-        <div class="bd-sec-h"><h2 class="bd-h2"><span class="bd-num">04</span>Дүүргээр, нэг хүнд ногдох</h2></div>
-        <p class="bd-sub bd-avg">Мянган ₮/хүн. Тасархай шугам нь дундаж: <b data-draw="d-avg" data-source="district_avg" class="dash-skeleton">—</b> мянган ₮. Зөвхөн нэрэндээ ганц дүүрэг дурдсан төслүүдийг тооцсон; хотын хэмжээний төсөл ороогүй.</p>
-        <div class="bd-chart dash-skeleton" id="district-chart" data-draw="district-chart" data-source="district_pc district_avg"></div>
-      </section>
+
+  <!-- Толгой -->
+  <header class="head">
+    <div>
+      <p class="kicker">Улаанбаатар хот · 2027 оны төсвийн төсөл</p>
+      <h1 class="title">Нийслэлийн 2027 оны төсөв: 4 бүлгийн хяналтын самбар</h1>
+      <p class="lede">Хөрөнгө оруулалт болон жагсаалтаас гадуурх урсгал зардлыг нийлүүлэхэд илтгэлийн 4 бүлэгт <b class="num dash-skeleton" data-draw="lede-total">—</b> тэрбум ₮ ногдож байна. Хамгийн их хэсэг нь <b class="dash-skeleton" data-draw="lede-top">—</b> (<b class="num dash-skeleton" data-draw="lede-share">—</b>%).</p>
     </div>
-  
-    <section id="reconcile" class="bd-card">
-      <div class="bd-sec-h">
-        <h2 class="bd-h2"><span class="bd-num">05</span>Илтгэл ба жагсаалтын тулгалт</h2>
-        <div class="bd-chips">
-          <button type="button" class="bd-chip" id="r-diff" data-mode="diff" aria-pressed="true">Зөрүүтэй · <span data-draw="r-ndiff" data-source="rec_counts" data-field="n" data-where="kind=diff">—</span></button>
-          <button type="button" class="bd-chip" id="r-all" data-mode="all" aria-pressed="false">Бүгд · <span data-draw="r-nall" data-source="rec_counts" data-field="n" data-where="kind=all">—</span></button>
-        </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false">Бараан горим</button>
+  </header>
+
+  <!-- Hero: нийт дүн ба 4 бүлгийн бүтэц -->
+  <section class="card hero" aria-labelledby="hero-lbl">
+    <div class="hero-l">
+      <div class="lbl" id="hero-lbl">Нийт, 4 бүлгээр</div>
+      <div class="hero-v"><span class="dash-skeleton" data-draw="k-total">—</span><span class="u">тэрбум ₮</span></div>
+      <div class="hero-s">Хөрөнгө оруулалт <b class="num" data-draw="k-invest2">—</b> + урсгал зардал, сан <b class="num" data-draw="k-off2">—</b></div>
+    </div>
+    <div class="hero-r">
+      <div class="lbl">4 бүлгийн эзлэх хувь. Хэсэг дээр дарж шүүнэ.</div>
+      <div class="tallbar dash-skeleton" data-draw="tallbar" role="group" aria-label="4 бүлгийн эзлэх хувь"></div>
+      <ul class="legend" data-draw="tall-legend"></ul>
+    </div>
+  </section>
+
+  <!-- Үзүүлэлтүүд -->
+  <section class="stats">
+    <div class="card stat">
+      <div class="lbl">Хөрөнгө оруулалт, 2027</div>
+      <div class="v"><span class="dash-skeleton" data-draw="k-invest">—</span><span class="u">тэрбум ₮</span></div>
+      <div class="s"><b data-draw="k-n">—</b> төсөл, арга хэмжээ (Хавсралт 2–5)</div>
+      <div class="thin" data-draw="k-status-bar" aria-hidden="true"></div>
+      <div class="mini-legend" data-draw="k-status-legend"></div>
+    </div>
+    <div class="card stat">
+      <div class="lbl">Жагсаалтаас гадуурх зардал, сан</div>
+      <div class="v"><span class="dash-skeleton" data-draw="k-off">—</span><span class="u">тэрбум ₮</span></div>
+      <div class="s">Коксжсон түлш, цалин, НТХС зэрэг илтгэлд орсон боловч хөрөнгө оруулалтын жагсаалтад ороогүй урсгал зардал</div>
+    </div>
+    <div class="card stat">
+      <div class="lbl">Илтгэлтэй тулгалт</div>
+      <div class="v"><span class="dash-skeleton" data-draw="k-match">—</span><span class="u">/ <span data-draw="k-checked">—</span> таарсан</span></div>
+      <div class="thin" data-draw="k-rec-bar" aria-hidden="true"></div>
+      <div class="mini-legend" data-draw="k-rec-legend"></div>
+    </div>
+  </section>
+
+  <!-- Шүүлтүүрийн мөр -->
+  <nav class="filterbar" aria-label="Бүлгээр шүүх">
+    <span class="fl">Бүлэг:</span>
+    <div class="chips" id="group-chips">
+      <button type="button" class="chip" data-group="" aria-pressed="true">Бүгд</button>
+      <button type="button" class="chip" data-group="ТҮГЖРЭЛ" aria-pressed="false"><i class="dot" data-c="0"></i>Түгжрэл</button>
+      <button type="button" class="chip" data-group="АГААРЫН БОХИРДОЛ" aria-pressed="false"><i class="dot" data-c="1"></i>Агаарын бохирдол</button>
+      <button type="button" class="chip" data-group="ДЭД БҮТЦИЙН ХҮРТЭЭМЖ" aria-pressed="false"><i class="dot" data-c="2"></i>Дэд бүтэц</button>
+      <button type="button" class="chip" data-group="ЗАСАГЛАЛ, ЭДИЙН ЗАСАГ" aria-pressed="false"><i class="dot" data-c="3"></i>Засаглал, эдийн засаг</button>
+    </div>
+    <span class="hint">Доорх бүх хэсэгт үйлчилнэ</span>
+  </nav>
+
+  <!-- 01 Бүлгийн карт -->
+  <section aria-labelledby="h-groups">
+    <div class="sec-h" style="margin-bottom:12px">
+      <h2 class="h2" id="h-groups"><span class="n">01</span>Илтгэлийн 4 бүлэг</h2>
+      <ul class="legend"><li><i class="sw"></i>Хөрөнгө оруулалт</li><li><i class="sw tint"></i>Урсгал зардал, сан</li></ul>
+    </div>
+    <div class="groups" data-draw="groups"></div>
+  </section>
+
+  <!-- 02 Табаар -->
+  <section class="card" aria-labelledby="h-tabs">
+    <div class="sec-h">
+      <h2 class="h2" id="h-tabs"><span class="n">02</span>Илтгэлийн табаар</h2>
+      <div class="tools">
+        <ul class="legend"><li><i class="sw"></i>Хөрөнгө оруулалт</li><li><i class="sw tint"></i>Урсгал зардал, сан</li></ul>
+        <button type="button" class="ghost" data-table-for="tab-chart" aria-pressed="false">Хүснэгтээр</button>
       </div>
-      <p class="bd-sub">Илтгэл, төсвийн танилцуулгын дүнг хөрөнгө оруулалтын жагсаалтаас тооцсон дүнтэй харьцуулав. Тэрбум ₮.</p>
-      <div class="bd-tw">
-        <table class="bd-table" data-source="reconcile" data-row-key="key">
-          <thead><tr><th data-field="slide">Слайд</th><th data-field="item">Үзүүлэлт</th><th class="n" data-field="deck_bn">Илтгэл</th><th class="n" data-field="list_bn">Жагсаалт</th><th class="n" data-field="diff_bn">Зөрүү</th><th data-field="status">Төлөв</th><th data-field="note">Тайлбар</th></tr></thead>
-          <tbody data-draw="rec-body"></tbody>
-        </table>
+    </div>
+    <p class="sub">Тэрбум ₮. Мөр дээр очиж (эсвэл Tab товчоор) дэлгэрэнгүйг харна.</p>
+    <div class="chart dash-skeleton" id="tab-chart" data-draw="tab-chart"></div>
+  </section>
+
+  <div class="grid2">
+    <!-- 03 Эх үүсвэрээр -->
+    <section class="card" aria-labelledby="h-fund">
+      <div class="sec-h">
+        <h2 class="h2" id="h-fund"><span class="n">03</span>Санхүүжилтийн эх үүсвэрээр</h2>
+        <button type="button" class="ghost" data-table-for="fund-chart" aria-pressed="false">Хүснэгтээр</button>
       </div>
+      <p class="sub">2027 оны хөрөнгө оруулалт, тэрбум ₮. Өнгө нь бүлгийг заана.</p>
+      <div class="chart dash-skeleton" id="fund-chart" data-draw="fund-chart"></div>
+      <ul class="legend" data-draw="fund-legend" style="margin-top:12px"></ul>
     </section>
-  
-    <details class="bd-notes" id="notes">
-      <summary>Аргачлал, анхаарах зүйл</summary>
-      <ul>
-        <li>Хөрөнгө оруулалт: Хавсралт 2–5-ын 391 мөр (нийслэлийн төсөв 855.5, замын сан 349.7, ОНХС 40.3, ГХХС 200.0 тэрбум ₮).</li>
-        <li>Урсгал зардал, сан: илтгэлд дурдсан боловч хөрөнгө оруулалтын жагсаалтад ороогүй дүн — коксжсон түлш 400.0, агаарын бохирдол бууруулах 76.9, хот нийтийн аж ахуй 105.2, цалин 196.9, НТХС 37.0, дүүргийн дэмжлэг 40.6, ҮТП-ийн дүрмийн сан 6.0, гэмт хэрэг ба гамшиг 74.0.</li>
-        <li>Үнэт цаасны 2,782.9 тэрбум (санхүүжилтийн эх үүсвэр) ба татварын 483.2 тэрбум (орлогын бууралт) зарлагын нийтэд ороогүй.</li>
-        <li>Илтгэлд давхар дурдагдсан ажлууд (паркийн ДЦС, дэд станц 87.7; гэрлэн дохио, сургуулийн орчны аюулгүй байдал 18.0) нэг удаа тоологдсон.</li>
-        <li>Таб бүрийн хуваарилалтыг төслийн нэр, төсвийн танилцуулгын 62–63-р хүснэгтээр хийсэн; боловсрол, төрийн үйлчилгээний зарим мөрийн ангилал баримтад нэрээр заагаагүй.</li>
-      </ul>
-    </details>
-  </div>  <footer class="site-foot">Эх сурвалж: Нийслэлийн 2027 оны төсвийн төсөл (Хавсралт 2–5), төсвийн танилцуулга, «2027 оны төсөв» илтгэл. Дүн тэрбум ₮.</footer>
+
+    <!-- 04 Дүүргээр -->
+    <section class="card" aria-labelledby="h-dist">
+      <div class="sec-h">
+        <h2 class="h2" id="h-dist"><span class="n">04</span>Дүүргээр, нэг хүнд ногдох</h2>
+        <button type="button" class="ghost" data-table-for="district-chart" aria-pressed="false">Хүснэгтээр</button>
+      </div>
+      <p class="sub">Мянган ₮/хүн. Тасархай шугам: дундаж <b class="num" data-draw="d-avg">—</b> мянган ₮; түүнээс доош дүүрэг саарал. Зөвхөн нэрэндээ ганц дүүрэг дурдсан төслийг тооцсон.</p>
+      <div class="chart dash-skeleton" id="district-chart" data-draw="district-chart"></div>
+    </section>
+  </div>
+
+  <!-- 05 Топ 10 -->
+  <section class="card" aria-labelledby="h-top">
+    <div class="sec-h"><h2 class="h2" id="h-top"><span class="n">05</span>2027 онд хамгийн их санхүүжих 10 төсөл</h2></div>
+    <p class="sub">Тэрбум ₮. Бүлгийн шүүлтүүрийг дагана.</p>
+    <div class="tw">
+      <table class="table">
+        <thead><tr><th class="rank">#</th><th>Төсөл</th><th>Эх үүсвэр</th><th class="r">2027 он</th><th class="r">Төсөвт өртөг</th></tr></thead>
+        <tbody data-draw="top-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 06 Тулгалт -->
+  <section class="card" id="reconcile" aria-labelledby="h-rec">
+    <div class="sec-h">
+      <h2 class="h2" id="h-rec"><span class="n">06</span>Илтгэл ба жагсаалтын тулгалт</h2>
+      <div class="chips">
+        <button type="button" class="chip" data-mode="diff" aria-pressed="true">Зөрүүтэй · <span class="num" data-draw="r-ndiff">—</span></button>
+        <button type="button" class="chip" data-mode="all" aria-pressed="false">Бүгд · <span class="num" data-draw="r-nall">—</span></button>
+      </div>
+    </div>
+    <p class="sub">Илтгэл, төсвийн танилцуулгын дүнг хөрөнгө оруулалтын жагсаалтаас тооцсон дүнтэй харьцуулав. Тэрбум ₮. Зөрүү ≤ 0.1 бол таарсан гэж үзсэн.</p>
+    <div class="tw">
+      <table class="table">
+        <thead><tr><th>Слайд</th><th>Үзүүлэлт</th><th class="r">Илтгэл</th><th class="r">Жагсаалт</th><th class="r">Зөрүү</th><th>Төлөв</th><th>Тайлбар</th></tr></thead>
+        <tbody data-draw="rec-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="card notes">
+    <summary>Аргачлал, анхаарах зүйл</summary>
+    <ul>
+      <li>Хөрөнгө оруулалт: Хавсралт 2–5-ын 391 мөр (нийслэлийн төсөв 855.5, замын сан 349.7, ОНХС 40.3, ГХХС 200.0 тэрбум ₮).</li>
+      <li>Урсгал зардал, сан: илтгэлд дурдсан боловч хөрөнгө оруулалтын жагсаалтад ороогүй дүн — коксжсон түлш 400.0, агаарын бохирдол бууруулах 76.9, хот нийтийн аж ахуй 105.2, цалин 196.9, НТХС 37.0, дүүргийн дэмжлэг 40.6, ҮТП-ийн дүрмийн сан 6.0, гэмт хэрэг ба гамшиг 74.0.</li>
+      <li>Үнэт цаасны 2,782.9 тэрбум (санхүүжилтийн эх үүсвэр) ба татварын 483.2 тэрбум (орлогын бууралт) зарлагын нийтэд ороогүй.</li>
+      <li>Илтгэлд давхар дурдагдсан ажлууд (паркийн ДЦС, дэд станц 87.7; гэрлэн дохио, сургуулийн орчны аюулгүй байдал 18.0) нэг удаа тоологдсон.</li>
+      <li>Таб бүрийн хуваарилалтыг төслийн нэр, төсвийн танилцуулгын 62–63-р хүснэгтээр хийсэн; боловсрол, төрийн үйлчилгээний зарим мөрийн ангилал баримтад нэрээр заагаагүй.</li>
+      <li>Дүүргийн нэг хүнд ногдох дүнд нэрэндээ ганц дүүрэг дурдсан төслүүдийг л тооцсон; хотын хэмжээний төсөл ороогүй.</li>
+    </ul>
+  </details>
+
+  <footer class="foot">Эх сурвалж: Нийслэлийн 2027 оны төсвийн төсөл (Хавсралт 2–5), төсвийн танилцуулга, «2027 оны төсөв» илтгэл. Дүн тэрбум ₮.</footer>
 </main>
 </body>
 </html>
