@@ -6,7 +6,7 @@
   <title>Нийслэлийн 2027 оны төсөв: 4 бүлгийн хяналтын самбар</title>
   <meta name="description" content="Улаанбаатар хотын 2027 оны төсвийн хөрөнгө оруулалт ба урсгал зардлыг илтгэлийн 4 бүлгээр нэгтгэсэн хяналтын самбар.">
   <meta property="og:title" content="Нийслэлийн 2027 оны төсөв: 4 бүлгийн хяналтын самбар">
-  <meta property="og:description" content="Түгжрэл, агаарын бохирдол, дэд бүтэц, засаглал: хөрөнгө оруулалт, эх үүсвэр, дүүргийн нэг хүнд ногдох дүн, илтгэлтэй тулгалт.">
+  <meta property="og:description" content="Түгжрэл, агаарын бохирдол, дэд бүтэц, засаглал: хөрөнгө оруулалт, эх үүсвэр, дүүрэг, ажил бүрийн дэлгэрэнгүй.">
   <meta name="theme-color" content="#2563c9">
   <script>
     (function () {
@@ -17,10 +17,10 @@
     })();
   </script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261127b">
-  <script defer src="assets/js/d3.min.js?v=20261127b"></script>
-  <script defer src="assets/js/dash-lite.js?v=20261127b"></script>
-  <script defer src="assets/js/app.js?v=20261127b"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261127c">
+  <script defer src="assets/js/d3.min.js?v=20261127c"></script>
+  <script defer src="assets/js/dash-lite.js?v=20261127c"></script>
+  <script defer src="assets/js/app.js?v=20261127c"></script>
 </head>
 <body>
 <main class="shell">
@@ -64,10 +64,10 @@
       <div class="s">Коксжсон түлш, цалин, НТХС зэрэг илтгэлд орсон боловч хөрөнгө оруулалтын жагсаалтад ороогүй урсгал зардал</div>
     </div>
     <div class="card stat">
-      <div class="lbl">Илтгэлтэй тулгалт</div>
-      <div class="v"><span class="dash-skeleton" data-draw="k-match">—</span><span class="u">/ <span data-draw="k-checked">—</span> таарсан</span></div>
-      <div class="thin" data-draw="k-rec-bar" aria-hidden="true"></div>
-      <div class="mini-legend" data-draw="k-rec-legend"></div>
+      <div class="lbl">2027 онд дуусах ажил</div>
+      <div class="v"><span class="dash-skeleton" data-draw="k-fin">—</span><span class="u">/ <span data-draw="k-n2">—</span> ажил</span></div>
+      <div class="thin" data-draw="k-fin-bar" aria-hidden="true"></div>
+      <div class="mini-legend" data-draw="k-fin-legend"></div>
     </div>
   </section>
 
@@ -129,34 +129,42 @@
     </section>
   </div>
 
-  <!-- 05 Топ 10 -->
-  <section class="card" aria-labelledby="h-top">
-    <div class="sec-h"><h2 class="h2" id="h-top"><span class="n">05</span>2027 онд хамгийн их санхүүжих 10 төсөл</h2></div>
-    <p class="sub">Тэрбум ₮. Бүлгийн шүүлтүүрийг дагана.</p>
-    <div class="tw">
-      <table class="table">
-        <thead><tr><th class="rank">#</th><th>Төсөл</th><th>Эх үүсвэр</th><th class="r">2027 он</th><th class="r">Төсөвт өртөг</th></tr></thead>
-        <tbody data-draw="top-body"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- 06 Тулгалт -->
-  <section class="card" id="reconcile" aria-labelledby="h-rec">
+  <!-- 05 Ажлын дэлгэрэнгүй -->
+  <section class="card" id="detail" aria-labelledby="h-detail">
     <div class="sec-h">
-      <h2 class="h2" id="h-rec"><span class="n">06</span>Илтгэл ба жагсаалтын тулгалт</h2>
-      <div class="chips">
-        <button type="button" class="chip" data-mode="diff" aria-pressed="true">Зөрүүтэй · <span class="num" data-draw="r-ndiff">—</span></button>
-        <button type="button" class="chip" data-mode="all" aria-pressed="false">Бүгд · <span class="num" data-draw="r-nall">—</span></button>
-      </div>
+      <h2 class="h2" id="h-detail"><span class="n">05</span>Ажлын дэлгэрэнгүй<span class="scope" data-draw="dt-scope"></span></h2>
     </div>
-    <p class="sub">Илтгэл, төсвийн танилцуулгын дүнг хөрөнгө оруулалтын жагсаалтаас тооцсон дүнтэй харьцуулав. Тэрбум ₮. Зөрүү ≤ 0.1 бол таарсан гэж үзсэн.</p>
+    <p class="sub">Дээрх бүлэг, доорх табаас сонгоно уу. 02-р хэсгийн табын график дээрх мөрийг дарж ч сонгож болно.</p>
+    <div class="chips tabchips" data-draw="dt-tabs" role="group" aria-label="Табаар шүүх"></div>
+    <div class="dt-stats" data-draw="dt-stats"></div>
+    <div class="hl-grid" data-draw="dt-highlights"></div>
+    <div class="dt-row">
+      <div class="dt-kinds">
+        <div class="mini-h">Ажлын төрлөөр <span>дарж жагсаалтыг шүүнэ</span></div>
+        <div class="chart" id="kind-chart" data-draw="kind-chart"></div>
+      </div>
+      <div class="dt-side" data-draw="dt-offlist"></div>
+    </div>
+    <div class="toolbar">
+      <label class="search"><span class="sr">Хайх</span><input type="search" id="dt-q" placeholder="Ажлын нэр, дүүрэг, хороогоор хайх…" autocomplete="off"></label>
+      <label class="sel"><span>Эрэмбэ</span>
+        <select id="dt-sort">
+          <option value="amt">2027 оны дүнгээр</option>
+          <option value="cost">Төсөвт өртгөөр</option>
+          <option value="end">Дуусах оноор</option>
+          <option value="name">Нэрээр</option>
+        </select>
+      </label>
+      <span class="count" data-draw="dt-count"></span>
+    </div>
     <div class="tw">
-      <table class="table">
-        <thead><tr><th>Слайд</th><th>Үзүүлэлт</th><th class="r">Илтгэл</th><th class="r">Жагсаалт</th><th class="r">Зөрүү</th><th>Төлөв</th><th>Тайлбар</th></tr></thead>
-        <tbody data-draw="rec-body"></tbody>
+      <table class="table" id="dt-table">
+        <thead><tr><th class="rank">#</th><th>Ажил</th><th>Төрөл</th><th>Эх үүсвэр</th><th>Хугацаа</th><th class="r">2027 он</th><th class="r">Төсөвт өртөг</th></tr></thead>
+        <tbody data-draw="dt-body"></tbody>
       </table>
     </div>
+    <div class="more-wrap"><button type="button" class="ghost" id="dt-more">Цааш харах</button></div>
+    <div data-draw="dt-related"></div>
   </section>
 
   <details class="card notes">
@@ -168,6 +176,9 @@
       <li>Илтгэлд давхар дурдагдсан ажлууд (паркийн ДЦС, дэд станц 87.7; гэрлэн дохио, сургуулийн орчны аюулгүй байдал 18.0) нэг удаа тоологдсон.</li>
       <li>Таб бүрийн хуваарилалтыг төслийн нэр, төсвийн танилцуулгын 62–63-р хүснэгтээр хийсэн; боловсрол, төрийн үйлчилгээний зарим мөрийн ангилал баримтад нэрээр заагаагүй.</li>
       <li>Дүүргийн нэг хүнд ногдох дүнд нэрэндээ ганц дүүрэг дурдсан төслүүдийг л тооцсон; хотын хэмжээний төсөл ороогүй.</li>
+      <li>Ажлын төрлийг (авто зам, инженерийн дэд бүтэц) төслийн нэрээр ангилсан. Бусад табад салбарын ангиллыг ашигласан.</li>
+      <li>«Агаарын бохирдолд хамааралтай» ажлыг нэрээр нь (дулааны эх үүсвэр, шугам; гэр хорооллын дахин төлөвлөлт; нарны зай) ялгасан. Эдгээр нь өөрийн бүлэгтээ тоологдсон тул нийт дүнд давхар ороогүй.</li>
+      <li>Илтгэлийн карт дахь «Хэрэгжүүлэх ажил», «Хүлээгдэж буй үр дүн»-г «2027 оны төсөв» илтгэлийн холбогдох слайдаас авсан.</li>
     </ul>
   </details>
 

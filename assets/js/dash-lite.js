@@ -12,7 +12,7 @@
 (function () {
   'use strict';
 
-  var DATASETS = ['projects', 'tabs', 'reconcile', 'district_pop'];
+  var DATASETS = ['projects', 'tabs', 'district_pop', 'highlights', 'offlist'];
   var DATA_DIR = 'data/';
 
   /* Бүлгийн өнгө CSS-ийн --g1…--g4 токеноос уншигдана (цайвар/бараан горимд тус тусдаа шалгагдсан). */
@@ -117,7 +117,7 @@
       if (window.innerWidth === w) return;
       w = window.innerWidth;
       clearTimeout(t);
-      t = setTimeout(function () { ['tab-chart', 'fund-chart', 'district-chart', 'tallbar'].forEach(run); }, 150);
+      t = setTimeout(function () { ['tab-chart', 'fund-chart', 'district-chart', 'tallbar', 'kind-chart'].forEach(run); }, 150);
     });
   }
 
